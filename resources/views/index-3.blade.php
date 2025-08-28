@@ -92,6 +92,26 @@
 <!-- Header area start -->
 <header>
     <div id="header-sticky" class="header__area header3 white-bg">
+        <div class="header-4__top-bar">
+            <div class="container">
+                <div class="header-4__top-bar-inner">
+                    <ul class="top-bar-list">
+                        <li><i class="fa-regular fa-location-dot"></i>Jl. Kasuari, Gebang, Kab. Jember</li>
+                        <li><i class="fa-sharp fa-regular fa-envelope"></i><a href="mailto:info@example.com">info@example.com</a></li>
+                        <li><i class="fa-regular fa-clock"></i>Friday - Wednesday: 1 pm - 11 pm</li>
+                    </ul>
+                    <div class="top-social">
+                        <h6>Follow us:</h6>
+                        <ul class="list">
+                            <li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
+                            <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                            <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+                            <li><a href="#"><i class="fa-brands fa-linkedin"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
         <div class="header-container">
             <div class="mega__menu-wrapper p-relative">
                 <div class="header__main">
